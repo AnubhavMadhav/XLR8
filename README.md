@@ -233,3 +233,5 @@ xlr8/
 3.  **Batching Strategy:**
     * *Decision:* The `Batcher` uses a `select` statement to flush on *either* size limit OR time interval.
     * *Reason:* Prevents "stranded data" where the last few documents sit in the buffer forever if the queue dries up.
+
+Built with ❤️ and Golang by Anubhav Madhav.
