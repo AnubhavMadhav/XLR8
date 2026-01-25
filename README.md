@@ -23,7 +23,8 @@ Unlike simple scripts that process documents sequentially, XLR8 implements a **B
 
 I chose a **Fan-Out / Fan-In** pattern with a **Token Bucket Rate Limiter**. This ensures the system utilizes available concurrency without overwhelming the downstream Embedding API or the Vector Database.
 
-![XLR8 Architecture](/xlr8-architecture.png)
+<!-- ![XLR8 Architecture](/xlr8-architecture.png) -->
+<img src="xlr8-architecture.png" alt="xlr8-architecture" width="410">
 
 
 ### Why this Architecture?
