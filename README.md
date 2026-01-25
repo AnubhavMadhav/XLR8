@@ -9,7 +9,7 @@
 > **High-Throughput RAG Ingestion Engine with Concurrent Worker Pools**
 
 <!-- ![XLR8](/assets/xlr8.png){: width=30%} -->
-<img src="assets/XLR8.png" alt="XLR8" width="340">
+<!-- <img src="assets/XLR8.png" alt="XLR8" width="340"> -->
 
 ## 1. Project Overview
 
