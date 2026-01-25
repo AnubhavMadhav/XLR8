@@ -119,7 +119,7 @@ Quality assurance is built-in to ensure thread safety in the highly concurrent w
 
 ### Step 1: Clone & Initialize
 ```bash
-git clone [https://github.com/AnubhavMadhav/XLR8.git](https://github.com/AnubhavMadhav/XLR8.git)
+git clone https://github.com/AnubhavMadhav/XLR8.git
 cd xlr8
 go mod tidy
 ```
