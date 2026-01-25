@@ -11,10 +11,6 @@
 <!-- ![XLR8](/assets/xlr8.png){: width=30%} -->
 <img src="assets/XLR8.png" alt="XLR8" width="340">
 
-XLR8 is a high-throughput, concurrent RAG (Retrieval-Augmented Generation) ingestion engine built in Go. It demonstrates the implementation of efficient parallelism, rate-limiting, and graceful shutdown patterns to process massive datasets into Vector Databases.
-
-
-
 ## 1. Project Overview
 
 **Project XLR8** is a high-performance, concurrent ingestion engine designed to process massive datasets for RAG (Retrieval-Augmented Generation) applications.
